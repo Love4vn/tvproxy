@@ -1,4 +1,11 @@
 #EXTM3U
 # playlist : soccersurge + multi-source (verified, soccer + tennis)
-# generated: 2026-12-08 03:59 UTC
-# streams  : 0
+# generated: 2026-12-08 15:19 UTC
+# streams  : 1
+
+#EXTINF:-1 tvg-name="Tenerife vs Atlético Madrid | English | 22:00 | 08/12/2026 [STRMGATE]" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/22.png" tvg-id="Soccer.Dummy.us" group-title="ESP W 1",Tenerife vs Atlético Madrid | English | 22:00 | 08/12/2026 [STRMGATE]
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401882443
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://xstream.st/livetv.php?stream=tv401882443&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTHTTP:Referer: https://xstream.st/livetv.php?stream=tv401882443
+https://edge2.candyshop.st/live3/tv401882443/index.m3u8?st=fkc1NdXYOrrJzRGkkd0gVw&e=1796753944
