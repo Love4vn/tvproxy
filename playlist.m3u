@@ -1,4 +1,128 @@
 #EXTM3U
 # playlist : soccersurge + multi-source (verified, soccer + tennis)
-# generated: 2026-12-18 12:20 UTC
-# streams  : 0
+# generated: 2026-12-18 18:03 UTC
+# streams  : 15
+
+#EXTINF:-1 tvg-name="Amed SFK vs Goztepe | LIVE | 19/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Turkish Süper Lig",Amed SFK vs Goztepe | LIVE | 19/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=1061ddd10c9dda9223a3fa5cd6817fc4%2Findex.m3u8&e=1797616678&sig=m8KCcEbGpeRxEgBqJVG8ji0ndQrBwfHE1kx5Uctq8OE&v=1797614878-2197
+
+#EXTINF:-1 tvg-name="Amed SFK vs Goztepe | LIVE | 19/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Turkish Süper Lig",Amed SFK vs Goztepe | LIVE | 19/12/2026 [Powerstream]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=1061ddd10c9dda9223a3fa5cd6817fc4%2Findex.m3u8&e=1797616689&sig=Jgr2TX5Kdtv7-8cJNaMjThNV7gkV8GX5YJOr8LehGz0&v=1797614889-2150
+
+#EXTINF:-1 tvg-name="Kasimpasa vs Fenerbahce | LIVE | 19/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Turkish Süper Lig",Kasimpasa vs Fenerbahce | LIVE | 19/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=c39a7e658e9c50b484d2e841aebb3181%2Findex.m3u8&e=1797616781&sig=DTppF14frxnfTUwttQgunRFq62p6crJQjEmwMdlXv3M&v=1797614981-3681
+
+#EXTINF:-1 tvg-name="Kasimpasa vs Fenerbahce | LIVE | 19/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Turkish Süper Lig",Kasimpasa vs Fenerbahce | LIVE | 19/12/2026 [Powerstream]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=c39a7e658e9c50b484d2e841aebb3181%2Findex.m3u8&e=1797616792&sig=lVYTAopA2hc1UMpbKnR2vnfXrw6hp2sKf4r5LT-kyZE&v=1797614992-4785
+
+#EXTINF:-1 tvg-name="Kasimpasa vs Fenerbahce | LIVE | 19/12/2026 [Wildgames]" tvg-logo="" tvg-id="Live.Event.us" group-title="Turkish Süper Lig",Kasimpasa vs Fenerbahce | LIVE | 19/12/2026 [Wildgames]
+#EXTVLCOPT:http-referrer=https://9d64f2d04fb66c5b782c1d5a14584191.dyntrail.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://9d64f2d04fb66c5b782c1d5a14584191.dyntrail.net
+#EXTVLCOPT:http-cookie=hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://9d64f2d04fb66c5b782c1d5a14584191.dyntrail.net/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://9d64f2d04fb66c5b782c1d5a14584191.dyntrail.net&Cookie=hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+#EXTHTTP:Referer: https://9d64f2d04fb66c5b782c1d5a14584191.dyntrail.net/|Origin: https://9d64f2d04fb66c5b782c1d5a14584191.dyntrail.net|Cookie: hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+https://6h1n59.l948728p57nx.net:8443/hls/cd88is8arjavh.m3u8?s=4h2WXCS5cdQrvAg2rowthw&e=1797636604
+
+#EXTINF:-1 tvg-name="Nice vs Toulouse | LIVE | 19/12/2026 [Dudestream1]" tvg-logo="" tvg-id="Live.Event.us" group-title="Coupe de France",Nice vs Toulouse | LIVE | 19/12/2026 [Dudestream1]
+#EXTVLCOPT:http-referrer=https://ninguno.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://ninguno.cc
+#EXTVLCOPT:http-cookie=session_id=5823229330025435; em_x_em=v1.eyJzY29wZSI6InNwb3J0c2ZyYW1lLm1lIiwiZXhwIjoxNzk3NjU4MjQyLCJzdGF0ZSI6eyJ0cmFjayI6IiIsInJlZmVyZXIiOiJodHRwczpcL1wvZHVkZXN0cmVhbTEuY29tXC8ifX0.6a780d409d597bc39ddf9fc6c1ffc522d9c7c280024d3a43b1fc9c6796217d6b; komi_aws=z3.q1bKU7Iy1FFKBJLmluZmhqYGJsY6SqlQrrmRGYiboWRVrWSKrKS2FgA.UC4LP1GF7M34iW6PeIFuDcACxFOkdx0OmJ_XZcZ6euM; bitmovin_analytics_uuid=f7be2799-e50b-4e6f-a3ce-615a31e54d86; cf_clearance=CiH1Tw7NsEeh6aQpJFlchPzZN5GVVHBlvqT3EMO2lNU2jWpMWaP-Ys4kYlzf7DFXJeyDz8Co8-gPH827Hf5dt3oOKWxzQqYIiRD93d_2W9tWSoAksQgZzpFxKae5Joakrm-XhJ47RYugnp645T6_0FKNYBtqC-IjfLfqWfz_XEwnTQVgQZoqU0xjKHpg3Srkil13a4mtohOGvRkcOMVcLwDanOnJrTyG0QMbtKIrbyTyXbY2iunLCf448jiZWTvTo2Yyvrl8QBY8SbChMqBxrotuCnIYuX5Vhu5irQRiOm168pw7rCWlAw3uN3G0_Vi8Bb4pN2mUxs06dgZo5UuILbyGHako3hiuiJGI2hw1DjWGFLYuLITNqYZj1fR0MbVgwASkDFMA8_a_5_TZSUF5Ht7UZ9je6qlY-0q3xGHTQdjVHHG_4ywJ4lIiuIz6Iu79Dxy00F5y0RERlrdk6k6i8pwY2WBhFL0qHr4B3_YyM-hqbIs8NDi7J0DX8AGCTuB8EhRbn5bgvHLDvYUEfc_hZ9PjUYFBo-p1Ke_5YXqwyMlzA9rFnh-JKA81B2hGnLkVsIo-5ASQS89BV-rwfDnD6pB23KaNHkOUMqcfMrP6fizR1KgHfh5c3zhBmzjqjxZFx5s-JZV_ziKOV343qG2JllJVgrizgFz_1-8fIsDUzjVHnRg8zg35AHhtmJVI4xKLqK43k_ttaeTeeRoQQKPu2RMSOoNlkARjMPe6JMdS8qgMY5b7vNeM558gUjPcYybUZh9qVAcHeOyS1ksEEQm8wL9LMoSHvtp9Kd3qkPhYBVoNZx-VgEUdNi1TYL0re93-kCbvVg
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://ninguno.cc/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://ninguno.cc&Cookie=session_id=5823229330025435; em_x_em=v1.eyJzY29wZSI6InNwb3J0c2ZyYW1lLm1lIiwiZXhwIjoxNzk3NjU4MjQyLCJzdGF0ZSI6eyJ0cmFjayI6IiIsInJlZmVyZXIiOiJodHRwczpcL1wvZHVkZXN0cmVhbTEuY29tXC8ifX0.6a780d409d597bc39ddf9fc6c1ffc522d9c7c280024d3a43b1fc9c6796217d6b; komi_aws=z3.q1bKU7Iy1FFKBJLmluZmhqYGJsY6SqlQrrmRGYiboWRVrWSKrKS2FgA.UC4LP1GF7M34iW6PeIFuDcACxFOkdx0OmJ_XZcZ6euM; bitmovin_analytics_uuid=f7be2799-e50b-4e6f-a3ce-615a31e54d86; cf_clearance=CiH1Tw7NsEeh6aQpJFlchPzZN5GVVHBlvqT3EMO2lNU2jWpMWaP-Ys4kYlzf7DFXJeyDz8Co8-gPH827Hf5dt3oOKWxzQqYIiRD93d_2W9tWSoAksQgZzpFxKae5Joakrm-XhJ47RYugnp645T6_0FKNYBtqC-IjfLfqWfz_XEwnTQVgQZoqU0xjKHpg3Srkil13a4mtohOGvRkcOMVcLwDanOnJrTyG0QMbtKIrbyTyXbY2iunLCf448jiZWTvTo2Yyvrl8QBY8SbChMqBxrotuCnIYuX5Vhu5irQRiOm168pw7rCWlAw3uN3G0_Vi8Bb4pN2mUxs06dgZo5UuILbyGHako3hiuiJGI2hw1DjWGFLYuLITNqYZj1fR0MbVgwASkDFMA8_a_5_TZSUF5Ht7UZ9je6qlY-0q3xGHTQdjVHHG_4ywJ4lIiuIz6Iu79Dxy00F5y0RERlrdk6k6i8pwY2WBhFL0qHr4B3_YyM-hqbIs8NDi7J0DX8AGCTuB8EhRbn5bgvHLDvYUEfc_hZ9PjUYFBo-p1Ke_5YXqwyMlzA9rFnh-JKA81B2hGnLkVsIo-5ASQS89BV-rwfDnD6pB23KaNHkOUMqcfMrP6fizR1KgHfh5c3zhBmzjqjxZFx5s-JZV_ziKOV343qG2JllJVgrizgFz_1-8fIsDUzjVHnRg8zg35AHhtmJVI4xKLqK43k_ttaeTeeRoQQKPu2RMSOoNlkARjMPe6JMdS8qgMY5b7vNeM558gUjPcYybUZh9qVAcHeOyS1ksEEQm8wL9LMoSHvtp9Kd3qkPhYBVoNZx-VgEUdNi1TYL0re93-kCbvVg
+#EXTHTTP:Referer: https://ninguno.cc/|Origin: https://ninguno.cc|Cookie: session_id=5823229330025435; em_x_em=v1.eyJzY29wZSI6InNwb3J0c2ZyYW1lLm1lIiwiZXhwIjoxNzk3NjU4MjQyLCJzdGF0ZSI6eyJ0cmFjayI6IiIsInJlZmVyZXIiOiJodHRwczpcL1wvZHVkZXN0cmVhbTEuY29tXC8ifX0.6a780d409d597bc39ddf9fc6c1ffc522d9c7c280024d3a43b1fc9c6796217d6b; komi_aws=z3.q1bKU7Iy1FFKBJLmluZmhqYGJsY6SqlQrrmRGYiboWRVrWSKrKS2FgA.UC4LP1GF7M34iW6PeIFuDcACxFOkdx0OmJ_XZcZ6euM; bitmovin_analytics_uuid=f7be2799-e50b-4e6f-a3ce-615a31e54d86; cf_clearance=CiH1Tw7NsEeh6aQpJFlchPzZN5GVVHBlvqT3EMO2lNU2jWpMWaP-Ys4kYlzf7DFXJeyDz8Co8-gPH827Hf5dt3oOKWxzQqYIiRD93d_2W9tWSoAksQgZzpFxKae5Joakrm-XhJ47RYugnp645T6_0FKNYBtqC-IjfLfqWfz_XEwnTQVgQZoqU0xjKHpg3Srkil13a4mtohOGvRkcOMVcLwDanOnJrTyG0QMbtKIrbyTyXbY2iunLCf448jiZWTvTo2Yyvrl8QBY8SbChMqBxrotuCnIYuX5Vhu5irQRiOm168pw7rCWlAw3uN3G0_Vi8Bb4pN2mUxs06dgZo5UuILbyGHako3hiuiJGI2hw1DjWGFLYuLITNqYZj1fR0MbVgwASkDFMA8_a_5_TZSUF5Ht7UZ9je6qlY-0q3xGHTQdjVHHG_4ywJ4lIiuIz6Iu79Dxy00F5y0RERlrdk6k6i8pwY2WBhFL0qHr4B3_YyM-hqbIs8NDi7J0DX8AGCTuB8EhRbn5bgvHLDvYUEfc_hZ9PjUYFBo-p1Ke_5YXqwyMlzA9rFnh-JKA81B2hGnLkVsIo-5ASQS89BV-rwfDnD6pB23KaNHkOUMqcfMrP6fizR1KgHfh5c3zhBmzjqjxZFx5s-JZV_ziKOV343qG2JllJVgrizgFz_1-8fIsDUzjVHnRg8zg35AHhtmJVI4xKLqK43k_ttaeTeeRoQQKPu2RMSOoNlkARjMPe6JMdS8qgMY5b7vNeM558gUjPcYybUZh9qVAcHeOyS1ksEEQm8wL9LMoSHvtp9Kd3qkPhYBVoNZx-VgEUdNi1TYL0re93-kCbvVg
+https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Famg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv%2Fplaylist.m3u8&ref=https%3A%2F%2Fninguno.cc%2F&origin=https%3A%2F%2Fninguno.cc&cookie=session_id%3D5823229330025435%3B%20em_x_em%3Dv1.eyJzY29wZSI6InNwb3J0c2ZyYW1lLm1lIiwiZXhwIjoxNzk3NjU4MjQyLCJzdGF0ZSI6eyJ0cmFjayI6IiIsInJlZmVyZXIiOiJodHRwczpcL1wvZHVkZXN0cmVhbTEuY29tXC8ifX0.6a780d409d597bc39ddf9fc6c1ffc522d9c7c280024d3a43b1fc9c6796217d6b%3B%20komi_aws%3Dz3.q1bKU7Iy1FFKBJLmluZmhqYGJsY6SqlQrrmRGYiboWRVrWSKrKS2FgA.UC4LP1GF7M34iW6PeIFuDcACxFOkdx0OmJ_XZcZ6euM%3B%20bitmovin_analytics_uuid%3Df7be2799-e50b-4e6f-a3ce-615a31e54d86%3B%20cf_clearance%3DCiH1Tw7NsEeh6aQpJFlchPzZN5GVVHBlvqT3EMO2lNU2jWpMWaP-Ys4kYlzf7DFXJeyDz8Co8-gPH827Hf5dt3oOKWxzQqYIiRD93d_2W9tWSoAksQgZzpFxKae5Joakrm-XhJ47RYugnp645T6_0FKNYBtqC-IjfLfqWfz_XEwnTQVgQZoqU0xjKHpg3Srkil13a4mtohOGvRkcOMVcLwDanOnJrTyG0QMbtKIrbyTyXbY2iunLCf448jiZWTvTo2Yyvrl8QBY8SbChMqBxrotuCnIYuX5Vhu5irQRiOm168pw7rCWlAw3uN3G0_Vi8Bb4pN2mUxs06dgZo5UuILbyGHako3hiuiJGI2hw1DjWGFLYuLITNqYZj1fR0MbVgwASkDFMA8_a_5_TZSUF5Ht7UZ9je6qlY-0q3xGHTQdjVHHG_4ywJ4lIiuIz6Iu79Dxy00F5y0RERlrdk6k6i8pwY2WBhFL0qHr4B3_YyM-hqbIs8NDi7J0DX8AGCTuB8EhRbn5bgvHLDvYUEfc_hZ9PjUYFBo-p1Ke_5YXqwyMlzA9rFnh-JKA81B2hGnLkVsIo-5ASQS89BV-rwfDnD6pB23KaNHkOUMqcfMrP6fizR1KgHfh5c3zhBmzjqjxZFx5s-JZV_ziKOV343qG2JllJVgrizgFz_1-8fIsDUzjVHnRg8zg35AHhtmJVI4xKLqK43k_ttaeTeeRoQQKPu2RMSOoNlkARjMPe6JMdS8qgMY5b7vNeM558gUjPcYybUZh9qVAcHeOyS1ksEEQm8wL9LMoSHvtp9Kd3qkPhYBVoNZx-VgEUdNi1TYL0re93-kCbvVg&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
+
+#EXTINF:-1 tvg-name="Nice vs Toulouse | LIVE | 19/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Coupe de France",Nice vs Toulouse | LIVE | 19/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=018dc4baf7d903a8b159f6e54f1dac55%2Findex.m3u8&e=1797616877&sig=tSpgeJjQXfnEIFcuA3fjDTTT8iYJQIrKE3L2zh-z5x0&v=1797615077-1664
+
+#EXTINF:-1 tvg-name="Frosinone vs Lazio | 00:30 | 19/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Serie A",Frosinone vs Lazio | 00:30 | 19/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1797617200&sig=9MADT628cPhumrxCKWZ6VuSF7X5woFZPBkOxp8Z01LY&v=1797615400-8881
+
+#EXTINF:-1 tvg-name="Frosinone vs Lazio | 00:30 | 19/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="Serie A",Frosinone vs Lazio | 00:30 | 19/12/2026 [Iohit]
+#EXTVLCOPT:http-referrer=https://imbed.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://imbed.st
+#EXTVLCOPT:http-cookie=session_id=5879357319089920
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=5879357319089920
+#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=5879357319089920
+https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2FbXF8jaamvbS-BwTHC2m6hA%2F1797637047%2Fcbsg%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D5879357319089920&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
+
+#EXTINF:-1 tvg-name="Frosinone vs Lazio | 00:30 | 19/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Serie A",Frosinone vs Lazio | 00:30 | 19/12/2026 [Powerstream]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1797617258&sig=DT_eBNGNhtund-JDhuWafuglMl4nDd6b188sqigM-Sc&v=1797615458-3979
+
+#EXTINF:-1 tvg-name="Lecce vs Internazionale | 02:45 | 19/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Serie A",Lecce vs Internazionale | 02:45 | 19/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1797617976&sig=PCPr6nibsD0_ZMZOdHW03O6dNAAPVTAwPnaa5x7O9v4&v=1797616176-5816
+
+#EXTINF:-1 tvg-name="Lecce vs Internazionale | 02:45 | 19/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Serie A",Lecce vs Internazionale | 02:45 | 19/12/2026 [Powerstream]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1797618034&sig=t2mF1DJH4QoKVAO6k-L6DF3-1giJj0B6Ia8fwaAllyw&v=1797616234-5114
+
+#EXTINF:-1 tvg-name="Vancouver Whitecaps vs New England Revolution | 09:00 | 19/12/2026 [Hdstreamcast]" tvg-logo="" tvg-id="Live.Event.us" group-title="MLS",Vancouver Whitecaps vs New England Revolution | 09:00 | 19/12/2026 [Hdstreamcast]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1797618615&sig=uC6vczZ11r4bsWAXWMUoGKT1wARz4vck-r-6wgw2DjM&v=1797616815-7393
+
+#EXTINF:-1 tvg-name="Vancouver Whitecaps vs New England Revolution | 09:00 | 19/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="MLS",Vancouver Whitecaps vs New England Revolution | 09:00 | 19/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1797618791&sig=hoVFM2tfYlGK6dVhwCmTdKfUIx3DJP0u3qY5AxqF_zg&v=1797616991-9389
+
+#EXTINF:-1 tvg-name="Vancouver Whitecaps vs New England Revolution | 09:00 | 19/12/2026 [Wildgames]" tvg-logo="" tvg-id="Live.Event.us" group-title="MLS",Vancouver Whitecaps vs New England Revolution | 09:00 | 19/12/2026 [Wildgames]
+#EXTVLCOPT:http-referrer=https://456d2f9b8efaf2efa382dae956784412.dyntrail.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://456d2f9b8efaf2efa382dae956784412.dyntrail.net
+#EXTVLCOPT:http-cookie=GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D; hf1=1
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://456d2f9b8efaf2efa382dae956784412.dyntrail.net/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://456d2f9b8efaf2efa382dae956784412.dyntrail.net&Cookie=GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D; hf1=1
+#EXTHTTP:Referer: https://456d2f9b8efaf2efa382dae956784412.dyntrail.net/|Origin: https://456d2f9b8efaf2efa382dae956784412.dyntrail.net|Cookie: GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D; hf1=1
+https://6h1n59.l948728p57nx.net:8443/hls/cd88is8arjavh.m3u8?s=pEuMiuaBxLNbVSJjSHhH6A&e=1797638615
