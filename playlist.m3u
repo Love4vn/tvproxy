@@ -1,13 +1,4 @@
 #EXTM3U
 # playlist : soccersurge + multi-source (verified, soccer + tennis)
-# generated: 2026-12-19 00:52 UTC
-# streams  : 1
-
-#EXTINF:-1 tvg-name="Vancouver Whitecaps vs New England Revolution | 09:00 | 19/12/2026 [Wildgames]" tvg-logo="" tvg-id="Live.Event.us" group-title="MLS",Vancouver Whitecaps vs New England Revolution | 09:00 | 19/12/2026 [Wildgames]
-#EXTVLCOPT:http-referrer=https://a9218d732f0f2b8f61c3b7bc33c88fc7.dyntrail.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://a9218d732f0f2b8f61c3b7bc33c88fc7.dyntrail.net
-#EXTVLCOPT:http-cookie=hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://a9218d732f0f2b8f61c3b7bc33c88fc7.dyntrail.net/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://a9218d732f0f2b8f61c3b7bc33c88fc7.dyntrail.net&Cookie=hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
-#EXTHTTP:Referer: https://a9218d732f0f2b8f61c3b7bc33c88fc7.dyntrail.net/|Origin: https://a9218d732f0f2b8f61c3b7bc33c88fc7.dyntrail.net|Cookie: hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
-https://k485k1.a737cozfwjmm.net:8443/hls/cd88is8arjavh.m3u8?s=J24qb7aBTpKFE8DqMt-uaw&e=1797663146
+# generated: 2026-12-19 05:55 UTC
+# streams  : 0
