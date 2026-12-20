@@ -1,287 +1,38 @@
 #EXTM3U
 # playlist : soccersurge + multi-source (verified, soccer + tennis)
-# generated: 2026-12-20 19:21 UTC
-# streams  : 34
+# generated: 2026-12-20 22:08 UTC
+# streams  : 4
 
-#EXTINF:-1 tvg-name="Schalke 04 vs Borussia Mönchengladbach | LIVE | 21/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="Bundesliga",Schalke 04 vs Borussia Mönchengladbach | LIVE | 21/12/2026 [Iohit]
+#EXTINF:-1 tvg-name="Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Iohit]
 #EXTVLCOPT:http-referrer=https://imbed.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
 #EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=5612364445411318
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=5612364445411318
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=5612364445411318
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2FXxQRJd51iBmDewoAygegVg%2F1797813817%2Fbun%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D5612364445411318&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
+#EXTVLCOPT:http-cookie=session_id=7468852275514916
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=7468852275514916
+#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=7468852275514916
+https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2F1Ru_iEpynQqk9UTWXqjtSw%2F1797826066%2Fs1%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D7468852275514916&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
 
-#EXTINF:-1 tvg-name="Schalke 04 vs Borussia Mönchengladbach | LIVE | 21/12/2026 [Iohit] #2" tvg-logo="" tvg-id="Live.Event.us" group-title="Bundesliga",Schalke 04 vs Borussia Mönchengladbach | LIVE | 21/12/2026 [Iohit] #2
+#EXTINF:-1 tvg-name="Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Iohit] #2" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Iohit] #2
 #EXTVLCOPT:http-referrer=https://imbed.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
 #EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=5612364445411318
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=5612364445411318
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=5612364445411318
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2FGGSp-WI2RUU6gH8M1Fz5lQ%2F1797813824%2Fbun%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D5612364445411318&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
+#EXTVLCOPT:http-cookie=session_id=7468852275514916
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=7468852275514916
+#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=7468852275514916
+https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2FLOmO3xA7-Wwnw3BP1ivRNA%2F1797826070%2Fs1%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D7468852275514916&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
 
-#EXTINF:-1 tvg-name="Schalke 04 vs Borussia Mönchengladbach | LIVE | 21/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Bundesliga",Schalke 04 vs Borussia Mönchengladbach | LIVE | 21/12/2026 [Bally-sports]
+#EXTINF:-1 tvg-name="Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Bally-sports]
 #EXTVLCOPT:http-referrer=https://matchli.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
 #EXTVLCOPT:http-origin=https://matchli.st
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
 #EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=673f06fa8727e2c89ea3ee4020890eed%2Findex.m3u8&e=1797794030&sig=Ws40W3g4QtlSeOJXxFxRYb7f50nPlDsXbOXcJFHO-Ys&v=1797792230-5507
+https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1797806281&sig=DDr6KYySGkrvE8l6TaP2nxFeQ5ybwsLlp_vHPRNOlwM&v=1797804481-2768
 
-#EXTINF:-1 tvg-name="Schalke 04 vs Borussia Mönchengladbach | LIVE | 21/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Bundesliga",Schalke 04 vs Borussia Mönchengladbach | LIVE | 21/12/2026 [Powerstream]
+#EXTINF:-1 tvg-name="Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Powerstream]
 #EXTVLCOPT:http-referrer=https://matchli.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
 #EXTVLCOPT:http-origin=https://matchli.st
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
 #EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=673f06fa8727e2c89ea3ee4020890eed%2Findex.m3u8&e=1797794074&sig=2mPakldf5OQW9kFm5skOwP7uXbXKb737UKFKb5WG3H8&v=1797792274-8424
-
-#EXTINF:-1 tvg-name="KVC Westerlo vs KAA Gent | LIVE | 21/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Belgian Pro League",KVC Westerlo vs KAA Gent | LIVE | 21/12/2026 [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=131aad542969f2e906086706986d6698%2Findex.m3u8&e=1797794141&sig=je1OMlRcYhpnnF9fZfOY1JpJub7KJ62ayMHxi9nFyRI&v=1797792341-7005
-
-#EXTINF:-1 tvg-name="KVC Westerlo vs KAA Gent | LIVE | 21/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Belgian Pro League",KVC Westerlo vs KAA Gent | LIVE | 21/12/2026 [Powerstream]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=131aad542969f2e906086706986d6698%2Findex.m3u8&e=1797794151&sig=lB5ppWEOr0CAh6hJqevWqnehgCgG2Sns2ycmtuvUEzM&v=1797792351-3627
-
-#EXTINF:-1 tvg-name="Estrela vs Maritimo | LIVE | 21/12/2026 [Zkotaa] #2" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Estrela vs Maritimo | LIVE | 21/12/2026 [Zkotaa] #2
-#EXTVLCOPT:http-referrer=https://cdn.embedca.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://cdn.embedca.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://cdn.embedca.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://cdn.embedca.st
-#EXTHTTP:Referer: https://cdn.embedca.st/|Origin: https://cdn.embedca.st
-https://streamedx.streamgate.link/cyvmffuZkf/es38/index.m3u8
-
-#EXTINF:-1 tvg-name="Estrela vs Maritimo | LIVE | 21/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Estrela vs Maritimo | LIVE | 21/12/2026 [Iohit]
-#EXTVLCOPT:http-referrer=https://imbed.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=6878130035220738
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=6878130035220738
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=6878130035220738
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2F1IGGvtW5p1h9KA_FL9jWfQ%2F1797814043%2Fs2%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D6878130035220738&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
-
-#EXTINF:-1 tvg-name="Estrela vs Maritimo | LIVE | 21/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Estrela vs Maritimo | LIVE | 21/12/2026 [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1797794254&sig=USxS4NTx_fzol94IaZxXFJze5P-F2EP8rriV4FLvPs0&v=1797792454-2749
-
-#EXTINF:-1 tvg-name="Estrela vs Maritimo | LIVE | 21/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Estrela vs Maritimo | LIVE | 21/12/2026 [Powerstream]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1797794265&sig=LNLKsjs8d-oDStAJj_v-2qJOIeBwlkBJO5YZlt0lIw0&v=1797792465-7838
-
-#EXTINF:-1 tvg-name="Alavés vs Elche | LIVE | 21/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="La Liga",Alavés vs Elche | LIVE | 21/12/2026 [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=9aba7a810e47b32163183d4d9e92840f%2Findex.m3u8&e=1797794462&sig=_pM563JRb03sGHVE_r1xV1HC6S2fhcUHf0WRashqe_Y&v=1797792662-6337
-
-#EXTINF:-1 tvg-name="Alavés vs Elche | LIVE | 21/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="La Liga",Alavés vs Elche | LIVE | 21/12/2026 [Iohit]
-#EXTVLCOPT:http-referrer=https://imbed.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=7602865864778620
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=7602865864778620
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=7602865864778620
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2FMjWfnCSkHKrYd5C9mn13Sw%2F1797814274%2Fpre1%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D7602865864778620&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
-
-#EXTINF:-1 tvg-name="Alavés vs Elche | LIVE | 21/12/2026 [Iohit] #2" tvg-logo="" tvg-id="Live.Event.us" group-title="La Liga",Alavés vs Elche | LIVE | 21/12/2026 [Iohit] #2
-#EXTVLCOPT:http-referrer=https://imbed.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=7602865864778620
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=7602865864778620
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=7602865864778620
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2FIE6S0jecl5L9OyfObOD5Cw%2F1797814282%2Fpre1%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D7602865864778620&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
-
-#EXTINF:-1 tvg-name="Alavés vs Elche | LIVE | 21/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="La Liga",Alavés vs Elche | LIVE | 21/12/2026 [Powerstream]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=9aba7a810e47b32163183d4d9e92840f%2Findex.m3u8&e=1797794518&sig=YC3QVSvXkc4yyjf-Bezfs4EywdPlkx0rpAYz70hiCzY&v=1797792718-9740
-
-#EXTINF:-1 tvg-name="Getafe vs Levante | LIVE | 21/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="La Liga",Getafe vs Levante | LIVE | 21/12/2026 [Iohit]
-#EXTVLCOPT:http-referrer=https://imbed.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=9554271018710871
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=9554271018710871
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=9554271018710871
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2F8Pkm62SV-KtmyHVoiV0Vkg%2F1797814614%2Fla%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D9554271018710871&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
-
-#EXTINF:-1 tvg-name="Getafe vs Levante | LIVE | 21/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="La Liga",Getafe vs Levante | LIVE | 21/12/2026 [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=9b49004040ccf64adf108ab4e17a68a6%2Findex.m3u8&e=1797794825&sig=mfDkvj2oHGCUc4E8KC76tnWGwZ-7xUUc0ClL7O0MUMg&v=1797793025-3251
-
-#EXTINF:-1 tvg-name="Getafe vs Levante | LIVE | 21/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="La Liga",Getafe vs Levante | LIVE | 21/12/2026 [Powerstream]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=9b49004040ccf64adf108ab4e17a68a6%2Findex.m3u8&e=1797794868&sig=d94zntmwgYnC5bJRoYMDM5ugF8H3D1ysmuDCfbQjOxU&v=1797793068-1228
-
-#EXTINF:-1 tvg-name="Union St.-Gilloise vs Club Brugge | LIVE | 21/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Belgian Pro League",Union St.-Gilloise vs Club Brugge | LIVE | 21/12/2026 [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=c43f93e25cb602599a2ba9a5ed372394%2Findex.m3u8&e=1797795002&sig=6c1s_s5GWj3_9nrpuDDoNR-Jnl21F20Oh-zMdwVLLjk&v=1797793202-9263
-
-#EXTINF:-1 tvg-name="Union St.-Gilloise vs Club Brugge | LIVE | 21/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Belgian Pro League",Union St.-Gilloise vs Club Brugge | LIVE | 21/12/2026 [Powerstream]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=c43f93e25cb602599a2ba9a5ed372394%2Findex.m3u8&e=1797795013&sig=Zv-Y_O2vOpkAihDztLQbIJPkvnb9MwpgZkF5P53itUw&v=1797793213-8907
-
-#EXTINF:-1 tvg-name="Genoa vs Udinese | LIVE | 21/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="Serie A",Genoa vs Udinese | LIVE | 21/12/2026 [Iohit]
-#EXTVLCOPT:http-referrer=https://imbed.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=2490096869706730
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=2490096869706730
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=2490096869706730
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2FwEj4KPR1ZCEKh13r3s8eeQ%2F1797815016%2Fita%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D2490096869706730&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
-
-#EXTINF:-1 tvg-name="Genoa vs Udinese | LIVE | 21/12/2026 [Iohit] #2" tvg-logo="" tvg-id="Live.Event.us" group-title="Serie A",Genoa vs Udinese | LIVE | 21/12/2026 [Iohit] #2
-#EXTVLCOPT:http-referrer=https://imbed.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=2490096869706730
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=2490096869706730
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=2490096869706730
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2Fwb-PIRzQvxsJFAht5p15ig%2F1797815022%2Fita%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D2490096869706730&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
-
-#EXTINF:-1 tvg-name="Genoa vs Udinese | LIVE | 21/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Serie A",Genoa vs Udinese | LIVE | 21/12/2026 [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1797795228&sig=4Ci9g-FfY_Julg8z11E1mQf53UI7mcY7jmDRmuh7MH0&v=1797793428-8168
-
-#EXTINF:-1 tvg-name="Genoa vs Udinese | LIVE | 21/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Serie A",Genoa vs Udinese | LIVE | 21/12/2026 [Powerstream]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1797795239&sig=__RQeekjPbBnBxiXNBC0USbwwJytUnMi69ubz4dFiqU&v=1797793439-2720
-
-#EXTINF:-1 tvg-name="PSV Eindhoven vs PEC Zwolle | 02:00 | 21/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Eredivisie",PSV Eindhoven vs PEC Zwolle | 02:00 | 21/12/2026 [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=a08663a4fc28ff247dda5e18cd4c7d89%2Findex.m3u8&e=1797795407&sig=4beOsux5b1v90K5PhEll_P69K36uzHRbMgGsDcpQ7iA&v=1797793607-4528
-
-#EXTINF:-1 tvg-name="PSV Eindhoven vs PEC Zwolle | 02:00 | 21/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Eredivisie",PSV Eindhoven vs PEC Zwolle | 02:00 | 21/12/2026 [Powerstream]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=a08663a4fc28ff247dda5e18cd4c7d89%2Findex.m3u8&e=1797795418&sig=bNE8dMaTDqfOYrqTSNHjj3DbrDNlMwnPz0Vnz0TO5x4&v=1797793618-9412
-
-#EXTINF:-1 tvg-name="Atalanta vs Napoli | 02:45 | 21/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="Serie A",Atalanta vs Napoli | 02:45 | 21/12/2026 [Iohit]
-#EXTVLCOPT:http-referrer=https://imbed.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=5766886400948399
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=5766886400948399
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=5766886400948399
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2FEBuQwjGKO73s-UuDm_pugA%2F1797815418%2Fita%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D5766886400948399&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
-
-#EXTINF:-1 tvg-name="Atalanta vs Napoli | 02:45 | 21/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Serie A",Atalanta vs Napoli | 02:45 | 21/12/2026 [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1797795629&sig=ftT0p1VBx_mc4o1MbHXSDq4o-Gqmuv0FZxhpC_T6VzY&v=1797793829-5586
-
-#EXTINF:-1 tvg-name="Atalanta vs Napoli | 02:45 | 21/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Serie A",Atalanta vs Napoli | 02:45 | 21/12/2026 [Powerstream]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1797795640&sig=p1ejPX0RP4XaNHgNBdFfs4QNRcIGCyJ1DmkSE84AMuE&v=1797793840-2707
-
-#EXTINF:-1 tvg-name="Deportivo vs Real Madrid | 03:00 | 21/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="La Liga",Deportivo vs Real Madrid | 03:00 | 21/12/2026 [Iohit]
-#EXTVLCOPT:http-referrer=https://imbed.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=9364417695818801
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=9364417695818801
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=9364417695818801
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2FlnRrZEBS-u1zEULzoEmVAQ%2F1797815787%2Fpre1%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D9364417695818801&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
-
-#EXTINF:-1 tvg-name="Deportivo vs Real Madrid | 03:00 | 21/12/2026 [Iohit] #2" tvg-logo="" tvg-id="Live.Event.us" group-title="La Liga",Deportivo vs Real Madrid | 03:00 | 21/12/2026 [Iohit] #2
-#EXTVLCOPT:http-referrer=https://imbed.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=9364417695818801
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=9364417695818801
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=9364417695818801
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2FKlAw52KOftmbBbl7WvMF3g%2F1797815794%2Fpre1%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D9364417695818801&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
-
-#EXTINF:-1 tvg-name="Deportivo vs Real Madrid | 03:00 | 21/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="La Liga",Deportivo vs Real Madrid | 03:00 | 21/12/2026 [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=9aba7a810e47b32163183d4d9e92840f%2Findex.m3u8&e=1797795999&sig=bLOKJaRuagkgnWn1hixioIFFVU16jDsYqTUvO0m23ME&v=1797794199-2729
-
-#EXTINF:-1 tvg-name="Deportivo vs Real Madrid | 03:00 | 21/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="La Liga",Deportivo vs Real Madrid | 03:00 | 21/12/2026 [Powerstream]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=9aba7a810e47b32163183d4d9e92840f%2Findex.m3u8&e=1797796043&sig=N3QxcAEXgSSRMWPLJ4665JTqkGUNDNfNXLQ6JU_L6Xk&v=1797794243-3472
-
-#EXTINF:-1 tvg-name="Santa Clara vs Vitória de Guimaraes | 03:30 | 21/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Santa Clara vs Vitória de Guimaraes | 03:30 | 21/12/2026 [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1797796218&sig=ug1uYN4QTzD8OojWxOJb88LW6dn_mhncatKYS2STUAo&v=1797794418-9940
-
-#EXTINF:-1 tvg-name="Santa Clara vs Vitória de Guimaraes | 03:30 | 21/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Santa Clara vs Vitória de Guimaraes | 03:30 | 21/12/2026 [Powerstream]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1797796229&sig=2k3QzSPUvEMC1KIr-vZdC3M2I0MjvYF5yB8C4dS7J9U&v=1797794429-4429
+https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1797806293&sig=zxmI-csx2Icy7t0Ed5cnQ4s43ogPfAg67IOk5GxIwfc&v=1797804493-6687
