@@ -1,4 +1,64 @@
 #EXTM3U
 # playlist : soccersurge + multi-source (verified, soccer + tennis)
-# generated: 2026-12-21 07:48 UTC
-# streams  : 0
+# generated: 2026-12-21 17:53 UTC
+# streams  : 7
+
+#EXTINF:-1 tvg-name="Trabzonspor vs Kocaelispor | LIVE | 22/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Turkish Süper Lig",Trabzonspor vs Kocaelispor | LIVE | 22/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=c39a7e658e9c50b484d2e841aebb3181%2Findex.m3u8&e=1797876244&sig=kInRMUvc4wfI_mpofh7o6WrmtfBVkYPwk7sQkKkVGJM&v=1797874444-4759
+
+#EXTINF:-1 tvg-name="Trabzonspor vs Kocaelispor | LIVE | 22/12/2026 [Wildgames]" tvg-logo="" tvg-id="Live.Event.us" group-title="Turkish Süper Lig",Trabzonspor vs Kocaelispor | LIVE | 22/12/2026 [Wildgames]
+#EXTVLCOPT:http-referrer=https://c25b3c218da4500674391afe8dfd2a6a.dyntrail.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://c25b3c218da4500674391afe8dfd2a6a.dyntrail.net
+#EXTVLCOPT:http-cookie=GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D; hf1=1
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://c25b3c218da4500674391afe8dfd2a6a.dyntrail.net/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://c25b3c218da4500674391afe8dfd2a6a.dyntrail.net&Cookie=GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D; hf1=1
+#EXTHTTP:Referer: https://c25b3c218da4500674391afe8dfd2a6a.dyntrail.net/|Origin: https://c25b3c218da4500674391afe8dfd2a6a.dyntrail.net|Cookie: GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D; hf1=1
+https://4n841w.awqb0f40a9yo.net:8443/hls/9pbbu39owf6b9.m3u8?s=KG3eSc7KUg_FdUJB3qW-3A&e=1797896076
+
+#EXTINF:-1 tvg-name="Al Ittihad vs Al Shabab | LIVE | 22/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Saudi Pro League",Al Ittihad vs Al Shabab | LIVE | 22/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=c0848baa0fff7dcc32acb6e770f6cfc4%2Findex.m3u8&e=1797876347&sig=UGE-8cpAEuvC7lfYSi8ZmrdMoHrpRzp6Lxgn9uUF0go&v=1797874547-9760
+
+#EXTINF:-1 tvg-name="Al Ittihad vs Al Shabab | LIVE | 22/12/2026 [Wildgames]" tvg-logo="" tvg-id="Live.Event.us" group-title="Saudi Pro League",Al Ittihad vs Al Shabab | LIVE | 22/12/2026 [Wildgames]
+#EXTVLCOPT:http-referrer=https://c25b3c218da4500674391afe8dfd2a6a.dyntrail.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://c25b3c218da4500674391afe8dfd2a6a.dyntrail.net
+#EXTVLCOPT:http-cookie=GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D; hf1=1
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://c25b3c218da4500674391afe8dfd2a6a.dyntrail.net/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://c25b3c218da4500674391afe8dfd2a6a.dyntrail.net&Cookie=GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D; hf1=1
+#EXTHTTP:Referer: https://c25b3c218da4500674391afe8dfd2a6a.dyntrail.net/|Origin: https://c25b3c218da4500674391afe8dfd2a6a.dyntrail.net|Cookie: GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D; hf1=1
+https://4n841w.awqb0f40a9yo.net:8443/hls/z700mrpx530rp.m3u8?s=IY-bF4swEKL003GRFA0haQ&e=1797896158
+
+#EXTINF:-1 tvg-name="Rio Ave vs Benfica | 01:45 | 22/12/2026 [Wildgames]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Rio Ave vs Benfica | 01:45 | 22/12/2026 [Wildgames]
+#EXTVLCOPT:http-referrer=https://filemars.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://filemars.net
+#EXTVLCOPT:http-cookie=hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://filemars.net/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://filemars.net&Cookie=hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+#EXTHTTP:Referer: https://filemars.net/|Origin: https://filemars.net|Cookie: hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+https://4n841w.awqb0f40a9yo.net:8443/hls/suddyn15kb5wj.m3u8?s=tjGv59mnamrOC0mfFKTcLQ&e=1797896274
+
+#EXTINF:-1 tvg-name="FC Famalicao vs FC Porto | 03:45 | 22/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",FC Famalicao vs FC Porto | 03:45 | 22/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1797877322&sig=76MIqrZxhf7uXtBBXbB3-8kK1auQL5ALN-lfV2grrVw&v=1797875522-2320
+
+#EXTINF:-1 tvg-name="FC Famalicao vs FC Porto | 03:45 | 22/12/2026 [Wildgames]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",FC Famalicao vs FC Porto | 03:45 | 22/12/2026 [Wildgames]
+#EXTVLCOPT:http-referrer=https://8ff3816baf70107f46c8e0c0d53de772.dyntrail.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://8ff3816baf70107f46c8e0c0d53de772.dyntrail.net
+#EXTVLCOPT:http-cookie=hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://8ff3816baf70107f46c8e0c0d53de772.dyntrail.net/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://8ff3816baf70107f46c8e0c0d53de772.dyntrail.net&Cookie=hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+#EXTHTTP:Referer: https://8ff3816baf70107f46c8e0c0d53de772.dyntrail.net/|Origin: https://8ff3816baf70107f46c8e0c0d53de772.dyntrail.net|Cookie: hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+https://4n841w.awqb0f40a9yo.net:8443/hls/9pbbu39owf6b9.m3u8?s=nreEsvmzKWeW61w83BR88w&e=1797897155
