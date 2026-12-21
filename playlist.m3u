@@ -1,38 +1,4 @@
 #EXTM3U
 # playlist : soccersurge + multi-source (verified, soccer + tennis)
-# generated: 2026-12-20 22:08 UTC
-# streams  : 4
-
-#EXTINF:-1 tvg-name="Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Iohit]
-#EXTVLCOPT:http-referrer=https://imbed.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=7468852275514916
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=7468852275514916
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=7468852275514916
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2F1Ru_iEpynQqk9UTWXqjtSw%2F1797826066%2Fs1%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D7468852275514916&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
-
-#EXTINF:-1 tvg-name="Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Iohit] #2" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Iohit] #2
-#EXTVLCOPT:http-referrer=https://imbed.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=7468852275514916
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=7468852275514916
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=7468852275514916
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fsaltext.st%3A8443%2Fs%2FLOmO3xA7-Wwnw3BP1ivRNA%2F1797826070%2Fs1%2Findex.m3u8&ref=https%3A%2F%2Fimbed.st%2F&origin=https%3A%2F%2Fimbed.st&cookie=session_id%3D7468852275514916&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
-
-#EXTINF:-1 tvg-name="Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1797806281&sig=DDr6KYySGkrvE8l6TaP2nxFeQ5ybwsLlp_vHPRNOlwM&v=1797804481-2768
-
-#EXTINF:-1 tvg-name="Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Santa Clara vs Vitória de Guimaraes | LIVE | 21/12/2026 [Powerstream]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1797806293&sig=zxmI-csx2Icy7t0Ed5cnQ4s43ogPfAg67IOk5GxIwfc&v=1797804493-6687
+# generated: 2026-12-21 01:28 UTC
+# streams  : 0
