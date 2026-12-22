@@ -1,4 +1,22 @@
 #EXTM3U
 # playlist : soccersurge + multi-source (verified, soccer + tennis)
-# generated: 2026-12-22 06:34 UTC
-# streams  : 0
+# generated: 2026-12-22 14:50 UTC
+# streams  : 2
+
+#EXTINF:-1 tvg-name="Braga vs Académico de Viseu | 01:45 | 23/12/2026 [Wildgames]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Braga vs Académico de Viseu | 01:45 | 23/12/2026 [Wildgames]
+#EXTVLCOPT:http-referrer=https://filemars.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://filemars.net
+#EXTVLCOPT:http-cookie=hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://filemars.net/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://filemars.net&Cookie=hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+#EXTHTTP:Referer: https://filemars.net/|Origin: https://filemars.net|Cookie: hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+https://9wd9h6.7m12bgo8dx9z.net:8443/hls/suddyn15kb5wj.m3u8?s=tW9JpZNjXNE_InDuxXe4qw&e=1797972507
+
+#EXTINF:-1 tvg-name="Sporting CP vs Estoril | 03:45 | 23/12/2026 [Wildgames]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Sporting CP vs Estoril | 03:45 | 23/12/2026 [Wildgames]
+#EXTVLCOPT:http-referrer=https://filemars.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://filemars.net
+#EXTVLCOPT:http-cookie=hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://filemars.net/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://filemars.net&Cookie=hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+#EXTHTTP:Referer: https://filemars.net/|Origin: https://filemars.net|Cookie: hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+https://9wd9h6.7m12bgo8dx9z.net:8443/hls/pq11l3p9wvhy.m3u8?s=7Env9qVlvcwdlSXDQP24rQ&e=1797972612
