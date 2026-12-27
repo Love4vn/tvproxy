@@ -1,4 +1,120 @@
 #EXTM3U
 # playlist : soccersurge + multi-source (verified, soccer + tennis)
-# generated: 2026-12-27 09:24 UTC
-# streams  : 0
+# generated: 2026-12-27 16:46 UTC
+# streams  : 14
+
+#EXTINF:-1 tvg-name="Santa Clara vs Estrela | LIVE | 27/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Santa Clara vs Estrela | LIVE | 27/12/2026 [Iohit]
+#EXTVLCOPT:http-referrer=https://imbed.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://imbed.st
+#EXTVLCOPT:http-cookie=session_id=7275818594928309
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=7275818594928309
+#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=7275818594928309
+https://hlsd.saltext.st:9443/live/San-Est-27-12/index.m3u8?token=1798388982t492ba87b47a07733e3ad148820ae0933272f0e49c724b4ef&from=iohit.st
+
+#EXTINF:-1 tvg-name="Santa Clara vs Estrela | LIVE | 27/12/2026 [Iohit] #2" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Santa Clara vs Estrela | LIVE | 27/12/2026 [Iohit] #2
+#EXTVLCOPT:http-referrer=https://imbed.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://imbed.st
+#EXTVLCOPT:http-cookie=session_id=7275818594928309
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=7275818594928309
+#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=7275818594928309
+https://hlsd.saltext.st:9443/live/San-Est-27-12/index.m3u8?token=1798388984s492ba87b47a07733fa397d815a3efac3052b0c57fd25c6c0&from=iohit.st&p=0&h=0
+
+#EXTINF:-1 tvg-name="Santa Clara vs Estrela | LIVE | 27/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Santa Clara vs Estrela | LIVE | 27/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1798390764&sig=F-cbUrS7b8u81uqjwL08UiJeq5-yDfuLl3jB3ov0e2I&v=1798388964-4017
+
+#EXTINF:-1 tvg-name="Santa Clara vs Estrela | LIVE | 27/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Santa Clara vs Estrela | LIVE | 27/12/2026 [Powerstream]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1798390796&sig=88P_1B4XSgHUFW1i6trb-aofRD-oApWD5DTNEkeDUTQ&v=1798388996-2849
+
+#EXTINF:-1 tvg-name="Racing Genk vs Lommel SK | LIVE | 27/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Belgian Pro League",Racing Genk vs Lommel SK | LIVE | 27/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=c43f93e25cb602599a2ba9a5ed372394%2Findex.m3u8&e=1798390868&sig=7OZ3E0rWqZ-vli8xRibSH14wIefOgpkNar2iEgis9t0&v=1798389068-1686
+
+#EXTINF:-1 tvg-name="Racing Genk vs Lommel SK | LIVE | 27/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Belgian Pro League",Racing Genk vs Lommel SK | LIVE | 27/12/2026 [Powerstream]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=c43f93e25cb602599a2ba9a5ed372394%2Findex.m3u8&e=1798390880&sig=1dxRRewSzuAJRmWB_JvvrC6DNd6-tQ3ODHHlkr7--r8&v=1798389080-7491
+
+#EXTINF:-1 tvg-name="Manchester United vs Nottingham Forest | 23:30 | 27/12/2026 [Suksukstreams]" tvg-logo="" tvg-id="Live.Event.us" group-title="Premier League",Manchester United vs Nottingham Forest | 23:30 | 27/12/2026 [Suksukstreams]
+#EXTVLCOPT:http-referrer=https://clappr.embedme.cfd/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://clappr.embedme.cfd
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://clappr.embedme.cfd/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://clappr.embedme.cfd
+#EXTHTTP:Referer: https://clappr.embedme.cfd/|Origin: https://clappr.embedme.cfd
+https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fhls.embedme.cfd%2Flive%2Fespn-401879195_2%2Findex.m3u8%3F_%3D1798389330797&ref=https%3A%2F%2Fclappr.embedme.cfd%2F&origin=https%3A%2F%2Fclappr.embedme.cfd&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
+
+#EXTINF:-1 tvg-name="Manchester United vs Nottingham Forest | 23:30 | 27/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="Premier League",Manchester United vs Nottingham Forest | 23:30 | 27/12/2026 [Iohit]
+#EXTVLCOPT:http-referrer=https://imbed.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://imbed.st
+#EXTVLCOPT:http-cookie=session_id=1529447810738381
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=1529447810738381
+#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=1529447810738381
+https://hlsd.saltext.st:9443/live/EPL02-Manchester-United-vs-Nottingham-Forest-27-12/index.m3u8?token=1798389439t8d7eb6b95aad00873422dc56989a9cd45bf9e2cd302df405&from=iohit.st
+
+#EXTINF:-1 tvg-name="Manchester United vs Nottingham Forest | 23:30 | 27/12/2026 [Iohit] #2" tvg-logo="" tvg-id="Live.Event.us" group-title="Premier League",Manchester United vs Nottingham Forest | 23:30 | 27/12/2026 [Iohit] #2
+#EXTVLCOPT:http-referrer=https://imbed.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://imbed.st
+#EXTVLCOPT:http-cookie=session_id=1529447810738381
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=1529447810738381
+#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=1529447810738381
+https://hlsd.saltext.st:9443/live/EPL02-Manchester-United-vs-Nottingham-Forest-27-12/index.m3u8?token=1798389440s8d7eb6b95aad00876a50dc6bbe132732e36bf9e7a0ce9ed4&from=iohit.st&p=0&h=0
+
+#EXTINF:-1 tvg-name="Manchester United vs Nottingham Forest | 23:30 | 27/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Premier League",Manchester United vs Nottingham Forest | 23:30 | 27/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1798391234&sig=8JZyYo-ItKjN5MJmxmYn95wSQMu1KQQvrSSuGFBrLig&v=1798389434-9368
+
+#EXTINF:-1 tvg-name="KAA Gent vs Antwerp | 00:30 | 28/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Belgian Pro League",KAA Gent vs Antwerp | 00:30 | 28/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=c43f93e25cb602599a2ba9a5ed372394%2Findex.m3u8&e=1798391301&sig=680GCZWxCPy27WgWozFIIX8yXzoA7grBC69esSEs8jM&v=1798389501-3512
+
+#EXTINF:-1 tvg-name="KAA Gent vs Antwerp | 00:30 | 28/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Belgian Pro League",KAA Gent vs Antwerp | 00:30 | 28/12/2026 [Powerstream]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=c43f93e25cb602599a2ba9a5ed372394%2Findex.m3u8&e=1798391312&sig=Irk51ZEKJZZHYv8Etg6pH6QWdpuvtgKdI40UiZKCpNA&v=1798389512-4185
+
+#EXTINF:-1 tvg-name="Crystal Palace vs Arsenal | 02:00 | 28/12/2026 [Suksukstreams]" tvg-logo="" tvg-id="Live.Event.us" group-title="Premier League",Crystal Palace vs Arsenal | 02:00 | 28/12/2026 [Suksukstreams]
+#EXTVLCOPT:http-referrer=https://clappr.embedme.cfd/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://clappr.embedme.cfd
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://clappr.embedme.cfd/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://clappr.embedme.cfd
+#EXTHTTP:Referer: https://clappr.embedme.cfd/|Origin: https://clappr.embedme.cfd
+https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fhls.embedme.cfd%2Flive%2Fespn-401878735_2%2Findex.m3u8%3F_%3D1798389841836&ref=https%3A%2F%2Fclappr.embedme.cfd%2F&origin=https%3A%2F%2Fclappr.embedme.cfd&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
+
+#EXTINF:-1 tvg-name="Crystal Palace vs Arsenal | 02:00 | 28/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Premier League",Crystal Palace vs Arsenal | 02:00 | 28/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1798391742&sig=mQgx9WJ6muz-HjjlhOxmEexZfHAiXOPVAgEP03w4IM0&v=1798389942-9889
