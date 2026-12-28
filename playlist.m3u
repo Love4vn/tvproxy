@@ -1,4 +1,133 @@
 #EXTM3U
 # playlist : soccersurge + multi-source (verified, soccer + tennis)
-# generated: 2026-12-28 07:44 UTC
-# streams  : 0
+# generated: 2026-12-28 18:36 UTC
+# streams  : 15
+
+#EXTINF:-1 tvg-name="Maritimo vs Braga | LIVE | 29/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Maritimo vs Braga | LIVE | 29/12/2026 [Iohit]
+#EXTVLCOPT:http-referrer=https://imbed.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://imbed.st
+#EXTVLCOPT:http-cookie=session_id=7225087750308434
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=7225087750308434
+#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=7225087750308434
+https://hlsd.saltext.st:9443/live/Mar-Bra-28-12/index.m3u8?token=1798482719t2d7d1fdc5f56667cee8d468d4cac3113cd553e5ce87c8715&from=iohit.st
+
+#EXTINF:-1 tvg-name="Maritimo vs Braga | LIVE | 29/12/2026 [Iohit] #2" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Maritimo vs Braga | LIVE | 29/12/2026 [Iohit] #2
+#EXTVLCOPT:http-referrer=https://imbed.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://imbed.st
+#EXTVLCOPT:http-cookie=session_id=7225087750308434
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=7225087750308434
+#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=7225087750308434
+https://hlsd.saltext.st:9443/live/Mar-Bra-28-12/index.m3u8?token=1798482721s2d7d1fdc5f56667ce5975881a98b042592974b0bf056e2b1&from=iohit.st&p=0&h=0
+
+#EXTINF:-1 tvg-name="Maritimo vs Braga | LIVE | 29/12/2026 [Iohit] #3" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Maritimo vs Braga | LIVE | 29/12/2026 [Iohit] #3
+#EXTVLCOPT:http-referrer=https://imbed.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://imbed.st
+#EXTVLCOPT:http-cookie=session_id=7225087750308434
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=7225087750308434
+#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=7225087750308434
+https://hlsd.saltext.st:9443/live/Mar-Bra-28-12/720p-2500k.m3u8?token=1798482721s2d7d1fdc5f56667ce5975881a98b042592974b0bf056e2b1&p=0&h=0
+
+#EXTINF:-1 tvg-name="Maritimo vs Braga | LIVE | 29/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Maritimo vs Braga | LIVE | 29/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1798484499&sig=BvJ6GYILww5WbxQQ0-ICnQmC_e8zP3qo9I_f5r3ODBk&v=1798482699-4199
+
+#EXTINF:-1 tvg-name="Maritimo vs Braga | LIVE | 29/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Maritimo vs Braga | LIVE | 29/12/2026 [Powerstream]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1798484510&sig=vBTn7_XhdmTNOGmPQDAec5Weuwrxc7TVZI344rWGDs8&v=1798482710-4844
+
+#EXTINF:-1 tvg-name="Maritimo vs Braga | LIVE | 29/12/2026 [Wildgames]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Maritimo vs Braga | LIVE | 29/12/2026 [Wildgames]
+#EXTVLCOPT:http-referrer=https://19869d8ddc66c9ad8284e68a0722e9ec.dyntrail.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://19869d8ddc66c9ad8284e68a0722e9ec.dyntrail.net
+#EXTVLCOPT:http-cookie=hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://19869d8ddc66c9ad8284e68a0722e9ec.dyntrail.net/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://19869d8ddc66c9ad8284e68a0722e9ec.dyntrail.net&Cookie=hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+#EXTHTTP:Referer: https://19869d8ddc66c9ad8284e68a0722e9ec.dyntrail.net/|Origin: https://19869d8ddc66c9ad8284e68a0722e9ec.dyntrail.net|Cookie: hf1=1; GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D
+https://8375pd.awqb0f40a9yo.net:8443/hls/9pbbu39owf6b9.m3u8?s=_jvH0aJqoxGkMx7ushhwVw&e=1798504332
+
+#EXTINF:-1 tvg-name="Gil Vicente vs Arouca | 01:45 | 29/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Gil Vicente vs Arouca | 01:45 | 29/12/2026 [Iohit]
+#EXTVLCOPT:http-referrer=https://imbed.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://imbed.st
+#EXTVLCOPT:http-cookie=session_id=6500550695488599
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=6500550695488599
+#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=6500550695488599
+https://hlsd.saltext.st:9443/live/Gil-Aro-28-12/index.m3u8?token=1798482824tad5937e794a7d2d3738bc92cf11a23e00efcd067a9368cf2&from=iohit.st
+
+#EXTINF:-1 tvg-name="Gil Vicente vs Arouca | 01:45 | 29/12/2026 [Iohit] #2" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Gil Vicente vs Arouca | 01:45 | 29/12/2026 [Iohit] #2
+#EXTVLCOPT:http-referrer=https://imbed.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://imbed.st
+#EXTVLCOPT:http-cookie=session_id=6500550695488599
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=6500550695488599
+#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=6500550695488599
+https://hlsd.saltext.st:9443/live/Gil-Aro-28-12/index.m3u8?token=1798482826sad5937e794a7d2d39d07640da24d0d7b513a7fab02c8e1fb&from=iohit.st&p=0&h=0
+
+#EXTINF:-1 tvg-name="Gil Vicente vs Arouca | 01:45 | 29/12/2026 [Iohit] #3" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Gil Vicente vs Arouca | 01:45 | 29/12/2026 [Iohit] #3
+#EXTVLCOPT:http-referrer=https://imbed.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://imbed.st
+#EXTVLCOPT:http-cookie=session_id=6500550695488599
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=6500550695488599
+#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=6500550695488599
+https://hlsd.saltext.st:9443/live/Gil-Aro-28-12/480p-1200k.m3u8?token=1798482826sad5937e794a7d2d39d07640da24d0d7b513a7fab02c8e1fb&p=0&h=0
+
+#EXTINF:-1 tvg-name="Gil Vicente vs Arouca | 01:45 | 29/12/2026 [Iohit] #4" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Gil Vicente vs Arouca | 01:45 | 29/12/2026 [Iohit] #4
+#EXTVLCOPT:http-referrer=https://imbed.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://imbed.st
+#EXTVLCOPT:http-cookie=session_id=6500550695488599
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=6500550695488599
+#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=6500550695488599
+https://hlsd.saltext.st:9443/live/Gil-Aro-28-12/source.m3u8?token=1798482826sad5937e794a7d2d39d07640da24d0d7b513a7fab02c8e1fb&p=0&h=857092
+
+#EXTINF:-1 tvg-name="Gil Vicente vs Arouca | 01:45 | 29/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Gil Vicente vs Arouca | 01:45 | 29/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=b4f3dde1a0936bfc95d172077b3bdd23%2Findex.m3u8&e=1798484607&sig=XToY14OyHHe5XIcgVT4BTWWbhCUc2d81NgEpuCE_XpU&v=1798482807-9898
+
+#EXTINF:-1 tvg-name="Gil Vicente vs Arouca | 01:45 | 29/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Gil Vicente vs Arouca | 01:45 | 29/12/2026 [Powerstream]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=b4f3dde1a0936bfc95d172077b3bdd23%2Findex.m3u8&e=1798484618&sig=PWCLPYq8vUvkxwbwiScwM_p9vqUydDU08SC4GkkisVY&v=1798482818-1207
+
+#EXTINF:-1 tvg-name="FC Porto vs C.D. Nacional | 03:45 | 29/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",FC Porto vs C.D. Nacional | 03:45 | 29/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1798484717&sig=SguNKsgxV-0NUwArEXoDpeT5H5Ds7wIeR_2bZg3gn4M&v=1798482917-6435
+
+#EXTINF:-1 tvg-name="FC Porto vs C.D. Nacional | 03:45 | 29/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",FC Porto vs C.D. Nacional | 03:45 | 29/12/2026 [Powerstream]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1798484729&sig=szRcQgi4H1X-3P18CD3sFiff-aTCScRtUlBowUj6Ui4&v=1798482929-5609
+
+#EXTINF:-1 tvg-name="FC Porto vs C.D. Nacional | 03:45 | 29/12/2026 [Wildgames]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",FC Porto vs C.D. Nacional | 03:45 | 29/12/2026 [Wildgames]
+#EXTVLCOPT:http-referrer=https://19869d8ddc66c9ad8284e68a0722e9ec.dyntrail.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://19869d8ddc66c9ad8284e68a0722e9ec.dyntrail.net
+#EXTVLCOPT:http-cookie=GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D; hf1=1
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://19869d8ddc66c9ad8284e68a0722e9ec.dyntrail.net/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://19869d8ddc66c9ad8284e68a0722e9ec.dyntrail.net&Cookie=GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D; hf1=1
+#EXTHTTP:Referer: https://19869d8ddc66c9ad8284e68a0722e9ec.dyntrail.net/|Origin: https://19869d8ddc66c9ad8284e68a0722e9ec.dyntrail.net|Cookie: GL_UI4=eJw9jUtOwzAUAJ3myyeRnpQDcIRUdUpYsuEGrKNn%2B6UYHLuynVBuj8WC3Yw00jDGDn0L2V51kG84whNXE3G5TGKgE02Sy5Pi52fJhzPiKMQR7nSYIwpDsYAmrOjjHPcCSuHRqhbK1SkyLdTCu%2B9Avs%2BhsLgS1G%2Fa0%2BJuqcBP5yE%2Fji%2BJtU2cDXBwoc%2B7Bqp3sdm4dfcV6x4rBg9Xg3Fxfp21SlpePCqC7BUaiZEuzv9ArSh8RXcFcEbN%2F%2F3ftTTabjeoFO1aJnXxg%2Fwvtr5EGw%3D%3D; hf1=1
+https://8375pd.awqb0f40a9yo.net:8443/hls/9pbbu39owf6b9.m3u8?s=E9KE7rdPUAahNEdkJNAe1A&e=1798504551
