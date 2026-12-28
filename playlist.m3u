@@ -1,38 +1,4 @@
 #EXTM3U
 # playlist : soccersurge + multi-source (verified, soccer + tennis)
-# generated: 2026-12-27 21:00 UTC
-# streams  : 4
-
-#EXTINF:-1 tvg-name="Crystal Palace vs Arsenal |  [Suksukstreams]" tvg-logo="" tvg-id="Live.Event.us" group-title="Premier League",Crystal Palace vs Arsenal |  [Suksukstreams]
-#EXTVLCOPT:http-referrer=https://clappr.embedme.cfd/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://clappr.embedme.cfd
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://clappr.embedme.cfd/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://clappr.embedme.cfd
-#EXTHTTP:Referer: https://clappr.embedme.cfd/|Origin: https://clappr.embedme.cfd
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fhls.embedme.cfd%2Flive%2Fespn-401878735_2%2Findex.m3u8%3F_%3D1798405119648&ref=https%3A%2F%2Fclappr.embedme.cfd%2F&origin=https%3A%2F%2Fclappr.embedme.cfd&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
-
-#EXTINF:-1 tvg-name="Crystal Palace vs Arsenal |  [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="Premier League",Crystal Palace vs Arsenal |  [Iohit]
-#EXTVLCOPT:http-referrer=https://imbed.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=4633748124018509
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=4633748124018509
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=4633748124018509
-https://hlsd.saltext.st:9443/live/EPL03-Crystal-Palace-19-00-Arsenal-27-12/index.m3u8?token=1798405227t169f298ed1f3cb2771cfb553369d49a22ad13905076f247a&from=iohit.st
-
-#EXTINF:-1 tvg-name="Crystal Palace vs Arsenal |  [Iohit] #2" tvg-logo="" tvg-id="Live.Event.us" group-title="Premier League",Crystal Palace vs Arsenal |  [Iohit] #2
-#EXTVLCOPT:http-referrer=https://imbed.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=4633748124018509
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=4633748124018509
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=4633748124018509
-https://hlsd.saltext.st:9443/live/EPL03-Crystal-Palace-19-00-Arsenal-27-12/index.m3u8?token=1798405229s169f298ed1f3cb2772e81c1f596841036b57cfabc3c396ef&from=iohit.st&p=0&h=0
-
-#EXTINF:-1 tvg-name="Crystal Palace vs Arsenal |  [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Premier League",Crystal Palace vs Arsenal |  [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1798407022&sig=HoQElHScbyVAsxpDGdUF9yu10j042pKogbSzyMFG5AM&v=1798405222-8547
+# generated: 2026-12-28 00:33 UTC
+# streams  : 0
