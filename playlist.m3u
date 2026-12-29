@@ -1,4 +1,36 @@
 #EXTM3U
 # playlist : soccersurge + multi-source (verified, soccer + tennis)
-# generated: 2026-12-29 10:04 UTC
-# streams  : 0
+# generated: 2026-12-29 18:04 UTC
+# streams  : 4
+
+#EXTINF:-1 tvg-name="Benfica vs Sporting CP | 03:45 | 30/12/2026 [Hdstreamcast]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Benfica vs Sporting CP | 03:45 | 30/12/2026 [Hdstreamcast]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1798569156&sig=mJKW1CcOlvhl9B5f63M_aZOcEQol196UOYQg6jR-t3E&v=1798567356-4672
+
+#EXTINF:-1 tvg-name="Benfica vs Sporting CP | 03:45 | 30/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Benfica vs Sporting CP | 03:45 | 30/12/2026 [Bally-sports]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1798569178&sig=8mj7ksXKcnpkKCFuMxHxB_6y3jK7Sk5uy-jYSn5fh1s&v=1798567378-5020
+
+#EXTINF:-1 tvg-name="Benfica vs Sporting CP | 03:45 | 30/12/2026 [Buff-streams]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Benfica vs Sporting CP | 03:45 | 30/12/2026 [Buff-streams]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1798569189&sig=E6GkpNY9HaRcQ3Zhq2_W_ZoPOC51B8eEjFsM4pr4PEw&v=1798567389-7172
+
+#EXTINF:-1 tvg-name="Benfica vs Sporting CP | 03:45 | 30/12/2026 [Powerstream]" tvg-logo="" tvg-id="Live.Event.us" group-title="Primeira Liga",Benfica vs Sporting CP | 03:45 | 30/12/2026 [Powerstream]
+#EXTVLCOPT:http-referrer=https://matchli.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
+#EXTVLCOPT:http-origin=https://matchli.st
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
+#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
+https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1798569221&sig=D6PThwshqOv1RdeMZ2aLp7fwNtCCuWbzhhAsfgjt7o0&v=1798567421-1394
