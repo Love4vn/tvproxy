@@ -1,46 +1,4 @@
 #EXTM3U
 # playlist : soccersurge + multi-source (verified, soccer + tennis)
-# generated: 2027-01-01 18:13 UTC
-# streams  : 5
-
-#EXTINF:-1 tvg-name="Al Nassr vs Al Hilal | LIVE | 02/01/2027 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="Saudi Pro League",Al Nassr vs Al Hilal | LIVE | 02/01/2027 [Iohit]
-#EXTVLCOPT:http-referrer=https://imbed.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=9636798137929465
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=9636798137929465
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=9636798137929465
-https://hlsd.saltext.st:9443/live/AlN-AlH-30-12/index.m3u8?token=1798826825t3a686aee7b5a06af20b0d07984d51ab3f6d395c821eeb7c7&from=iohit.st
-
-#EXTINF:-1 tvg-name="Al Nassr vs Al Hilal | LIVE | 02/01/2027 [Iohit] #2" tvg-logo="" tvg-id="Live.Event.us" group-title="Saudi Pro League",Al Nassr vs Al Hilal | LIVE | 02/01/2027 [Iohit] #2
-#EXTVLCOPT:http-referrer=https://imbed.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://imbed.st
-#EXTVLCOPT:http-cookie=session_id=9636798137929465
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbed.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://imbed.st&Cookie=session_id=9636798137929465
-#EXTHTTP:Referer: https://imbed.st/|Origin: https://imbed.st|Cookie: session_id=9636798137929465
-https://hlsd.saltext.st:9443/live/AlN-AlH-30-12/index.m3u8?token=1798826826s3a686aee7b5a06af5f3930fa18a2b587054920feedde1383&from=iohit.st&p=0&h=0
-
-#EXTINF:-1 tvg-name="Al Nassr vs Al Hilal | LIVE | 02/01/2027 [Creaseline]" tvg-logo="" tvg-id="Live.Event.us" group-title="Saudi Pro League",Al Nassr vs Al Hilal | LIVE | 02/01/2027 [Creaseline]
-#EXTVLCOPT:http-referrer=https://dadaplay.click/player2.html?s=streamhd22
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-cookie=cookieCheck=1; hlsSession=87ad6d86-cc2a-45f1-8d0f-19f4ba67d5fa; session_id=2677224768937328
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://dadaplay.click/player2.html?s=streamhd22&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Cookie=cookieCheck=1; hlsSession=87ad6d86-cc2a-45f1-8d0f-19f4ba67d5fa; session_id=2677224768937328
-#EXTHTTP:Referer: https://dadaplay.click/player2.html?s=streamhd22|Cookie: cookieCheck=1; hlsSession=87ad6d86-cc2a-45f1-8d0f-19f4ba67d5fa; session_id=2677224768937328
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fdadaplay.click%2Fstreamhd22%2Findex.m3u8&ref=https%3A%2F%2Fdadaplay.click%2Fplayer2.html%3Fs%3Dstreamhd22&cookie=cookieCheck%3D1%3B%20hlsSession%3D87ad6d86-cc2a-45f1-8d0f-19f4ba67d5fa%3B%20session_id%3D2677224768937328&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
-
-#EXTINF:-1 tvg-name="Al Nassr vs Al Hilal | LIVE | 02/01/2027 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="Saudi Pro League",Al Nassr vs Al Hilal | LIVE | 02/01/2027 [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://matchli.st
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st
-https://hls.lshls.st/secure_hls.php?path=c0848baa0fff7dcc32acb6e770f6cfc4%2Findex.m3u8&e=1798828633&sig=mjvsFTQAO-EtUjwkBPqhqPyGqff1qBWoxljf_V3Sqac&v=1798826833-3371
-
-#EXTINF:-1 tvg-name="Leeds United vs Everton | 03:00 | 02/01/2027 [Suksukstreams]" tvg-logo="" tvg-id="Live.Event.us" group-title="Premier League",Leeds United vs Everton | 03:00 | 02/01/2027 [Suksukstreams]
-#EXTVLCOPT:http-referrer=https://clappr.embedme.cfd/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0
-#EXTVLCOPT:http-origin=https://clappr.embedme.cfd
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://clappr.embedme.cfd/&User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0&Origin=https://clappr.embedme.cfd
-#EXTHTTP:Referer: https://clappr.embedme.cfd/|Origin: https://clappr.embedme.cfd
-https://sportsurge-proxy.love4vn.workers.dev/?url=https%3A%2F%2Fhls.auraplay.cfd%2Flive%2Fsky-sports-main-event-uhd%2Findex.m3u8%3F_%3D1798827015020&ref=https%3A%2F%2Fclappr.embedme.cfd%2F&origin=https%3A%2F%2Fclappr.embedme.cfd&ua=Mozilla%2F5.0%20%28X11%3B%20Ubuntu%3B%20Linux%20x86_64%3B%20rv%3A159.0%29%20Gecko%2F20100101%20Firefox%2F159.0
+# generated: 2027-01-01 23:57 UTC
+# streams  : 0
